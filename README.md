@@ -22,6 +22,8 @@
 
 ## Sobre mim
 
+English: intermediate
+
 Atuo na área de TI do Grupo Lins Ferrão (Pompéia/Gang), trabalhando com suporte, sistemas e processos relacionados a equipamentos e estoque.
 
 No dia a dia, percebi que várias tarefas poderiam ficar mais organizadas com tecnologia. Isso me motivou a desenvolver projetos próprios, principalmente com Python, SQL e aplicações para facilitar consultas e acompanhar informações.
