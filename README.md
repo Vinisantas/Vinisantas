@@ -30,6 +30,8 @@ Sou formado em Análise e Desenvolvimento de Sistemas pela UNINTER e estou cursa
 
 Atualmente, estudo e pratico tanto desenvolvimento backend quanto análise de dados. Quero continuar evoluindo nessas áreas construindo projetos que tenham uma utilidade clara.
 
+Na prática, organizei o controle de 53 mil ativos de TI e construí 2 dashboards em Power BI: um de KPIs dos chamados de suporte técnico e outro de pedidos de equipamentos em estoque.
+
 ## Projetos
 
 ### [Controle de Ativos TI](https://github.com/Vinisantas/Controle)
@@ -44,6 +46,18 @@ API REST desenvolvida como projeto prático de backend para uma rede de lanchone
 
 **Tecnologias:** Python, FastAPI, SQLAlchemy, PostgreSQL, Docker e JWT.
 
+### [Financas](https://github.com/Vinisantas/Financas)
+
+Sistema de finanças com receitas, despesas, fluxo de caixa, relatórios e dashboard.
+
+**Tecnologias:** Python, Flask/Streamlit e SQLite.
+
+### [WhatsSender](https://github.com/Vinisantas/WhatsSender)
+
+Automação de envio de mensagens no WhatsApp a partir de lista de contatos.
+
+**Tecnologias:** Python.
+
 ## Tecnologias com que trabalho ou estudo
 
 - **Linguagem e backend:** Python, FastAPI, APIs REST
@@ -57,6 +71,7 @@ API REST desenvolvida como projeto prático de backend para uma rede de lanchone
 - LinkedIn: https://www.linkedin.com/in/vinicius-santana-vs
 - E-mail: viniciuspereirasantana@gmail.com
 - GitHub: https://github.com/Vinisantas
+- Portfólio: https://viniciussantana.netlify.app
 
 ---
 
